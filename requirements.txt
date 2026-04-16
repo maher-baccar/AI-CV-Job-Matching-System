@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pandas
+sentence-transformers
+spacy
+pypdf
+faiss-cpu
+python-multipart
