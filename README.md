@@ -44,7 +44,7 @@ The backend uses a three-stage NLP pipeline:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/ai-cv-matcher.git
+git clone https://github.com/maher-baccar/AI-CV-Job-Matching-System.git
 cd ai-cv-matcher
 ```
 
